@@ -10,10 +10,10 @@ const ctx = canvas.getContext("2d");
 const scanDiscV = document.getElementById("scanDisc");
 const sensitivity = document.getElementById("sensitivity");
 const sensitivityValue = document.getElementById("sensitivityValue");
-const scanMode = document.getElementById("scanMode")
-const colorControls = document.getElementById("colorControls")
-const backgroundMode = document.getElementById("backgroundMode")
-
+const scanMode = document.getElementById("scanMode");
+const colorControls = document.getElementById("colorControls");
+const backgroundMode = document.getElementById("backgroundMode");
+const backgroundControls = document.getElementById("backgroundControls");
 
 sensitivity.addEventListener("input", function () {
   sensitivityValue.textContent = sensitivity.value;
@@ -22,8 +22,10 @@ sensitivity.addEventListener("input", function () {
 scanMode.addEventListener("change", function () {
   if (scanMode.value === "color") {
     colorControls.style.display = "block";
+    backgroundControls.style.dislay = "none";
   } else {
     colorControls.style.display = "none";
+    backgroundControls.style.display = "block";
   }
 });
 
