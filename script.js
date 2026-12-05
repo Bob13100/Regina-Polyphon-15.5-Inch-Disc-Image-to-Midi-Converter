@@ -22,7 +22,7 @@ sensitivity.addEventListener("input", function () {
 scanMode.addEventListener("change", function () {
   if (scanMode.value === "color") {
     colorControls.style.display = "block";
-    backgroundControls.style.dislay = "none";
+    backgroundControls.style.display = "none";
   } else {
     colorControls.style.display = "none";
     backgroundControls.style.display = "block";
