@@ -12,7 +12,7 @@
   <p>Make sure the image is clear and straight-on. Dark backgrounds, black especially, are HIGHLY recommended.</p>
 
   <label for="scanMode">Scan Mode:</label>
-
+  
 <select id="scanMode">
     <option value="automatic">Automatic Detection</option>
     <option value="color">Manual Color Detection</option>
@@ -20,13 +20,14 @@
 </select>
   
 <br><br>
-  
-<label for="backgroundMode">Surface Underneath Disc:</label>
 
+<div id="backgroundControls">
+<label for="backgroundMode">Surface Underneath Disc:</label>
 <select id="backgroundMode">
   <option value="dark">Dark Surface</option>
   <option value="light">Light Surface</option>
 </select>
+</div>
   
 <div id="colorControls" style="display: none;">
   <label for="holeColor">Hole Color:</label>
