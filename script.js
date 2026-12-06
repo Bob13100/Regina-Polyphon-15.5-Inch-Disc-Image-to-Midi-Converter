@@ -24,8 +24,13 @@ scanMode.addEventListener("change", function () {
     colorControls.style.display = "block";
     backgroundControls.style.display = "none";
   } else {
-    colorControls.style.display = "none";
-    backgroundControls.style.display = "block";
+    if (scanMode.value === "manual") {
+      colorControls.style.display = "none";
+      backgroundControls.style.display = "none";
+    } else {
+      colorControls.style.display = "none";
+      backgroundControls.style.display = "block";
+    }
   }
 });
 
