@@ -14,6 +14,7 @@ const scanMode = document.getElementById("scanMode");
 const colorControls = document.getElementById("colorControls");
 const backgroundMode = document.getElementById("backgroundMode");
 const backgroundControls = document.getElementById("backgroundControls");
+const backgroundIsLight = backgroundMode.value === "light";
 
 sensitivity.addEventListener("input", function () {
   sensitivityValue.textContent = sensitivity.value;
@@ -168,8 +169,14 @@ ctx.drawImage(
       const blue = pixels[index + 2];
       const gray = (red + green + blue) / 3;
 
-      if (gray < threshold) {
-        dark[y * canvas.width + x] = 1;
+      if (backgroundIsLight) {
+        if (gray > threshold) {
+          dark[y * canvas.wdith + x] = 1;
+        }
+      } else {
+        if (gray < threshold) {
+          dark[y * canvas.width + x] = 1;
+        }
       }
     }
   }
