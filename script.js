@@ -171,7 +171,7 @@ ctx.drawImage(
 
       if (backgroundIsLight) {
         if (gray > threshold) {
-          dark[y * canvas.wdith + x] = 1;
+          dark[y * canvas.width + x] = 1;
         }
       } else {
         if (gray < threshold) {
