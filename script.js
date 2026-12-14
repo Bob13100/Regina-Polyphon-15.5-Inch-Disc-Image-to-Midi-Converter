@@ -14,7 +14,6 @@ const scanMode = document.getElementById("scanMode");
 const colorControls = document.getElementById("colorControls");
 const backgroundMode = document.getElementById("backgroundMode");
 const backgroundControls = document.getElementById("backgroundControls");
-const backgroundIsLight = backgroundMode.value === "light";
 
 sensitivity.addEventListener("input", function () {
   sensitivityValue.textContent = sensitivity.value;
@@ -153,6 +152,8 @@ ctx.drawImage(
   const threshold = Number(sensitivity.value);
   const minArea = 8;
   const maxArea = 10000000;
+
+  const backgroundIsLight = backgroundMode.value === "light";
 
   const dark = new Uint8Array(canvas.width * canvas.height);
 
