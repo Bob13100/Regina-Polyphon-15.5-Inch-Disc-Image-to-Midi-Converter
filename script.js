@@ -151,7 +151,7 @@ ctx.drawImage(
 
   const threshold = Number(sensitivity.value);
   const minArea = 8;
-  const maxArea = 10000000;
+  const maxArea = 50;
 
   const backgroundIsLight = backgroundMode.value === "light";
 
